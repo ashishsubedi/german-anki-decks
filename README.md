@@ -6,8 +6,8 @@ Custom-built **German A2** and **German B1** Anki decks aligned with the **Netzw
 
 | Deck | Notes | Cards | Subdecks | Audio Files | Download |
 |---|---:|---:|---:|---:|---|
-| **German A2 Vocab** | 437 | 780 | 27 | 403 | [`German_A2_Vocab.apkg`](German_A2_Vocab.apkg) |
-| **German B1 Vocab** | 286 | 511 | 27 | 260 | [`German_B1_Vocab.apkg`](German_B1_Vocab.apkg) |
+| **German A2 Vocab** | 1,234 | 2,248 | 27 | 1,142 | [`German_A2_Vocab.apkg`](German_A2_Vocab.apkg) |
+| **German B1 Vocab** | 1,230 | 2,242 | 27 | 1,138 | [`German_B1_Vocab.apkg`](German_B1_Vocab.apkg) |
 
 ## Features
 
